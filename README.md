@@ -1,16 +1,34 @@
-## Hi there 👋
+# Harsh Mishra
 
-<!--
-**Harsh11100/Harsh11100** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**SAP Operations & Data Management Associate at BFN Forgings** · Data analytics · Palghar, India
 
-Here are some ideas to get you started:
+I work with SAP and Excel data for production reporting, and I build dashboards and web apps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/harsh-mishra-a2b90a295) · [Email](mailto:hm003254@gmail.com)
+
+## Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Shop Floor Performance Dashboard](https://harsh11100.github.io/shop-floor-dashboard/) ([code](https://github.com/Harsh11100/shop-floor-dashboard)) | Target achievement, turn loss, downtime and insert consumption by bay and shift. Runs on generated sample data. | HTML, CSS, JavaScript |
+| [CreditIQ](https://creditiq.lovable.app) | Credit risk dashboard based on a JPMorgan Chase job simulation on Forage | React, TypeScript |
+| [OVHA](https://ovha.lovable.app) | Roadside assistance app with SOS, maps, chat and an AI repair helper | React, TypeScript, Supabase |
+| [MyDietCoach](https://my-healthy-habit-20.lovable.app) | Nutrition app with coach-client matching and meal planning | React, Flask, MySQL |
+
+## Skills
+
+- **Data:** SQL, Excel (pivot tables, XLOOKUP, Power Query), Python (pandas)
+- **Business systems:** SAP S/4HANA
+- **Development:** React, TypeScript, Flask, PostgreSQL, Supabase
+
+## Experience and education
+
+- **SAP Operations & Data Management Associate**, BFN Forgings Pvt. Ltd. (2026 to present)
+- **SQL Intern & Industrial Trainee**, Plasmid Innovation Ltd. (Sep to Nov 2024)
+- **B.Sc. Computer Science**, University of Mumbai (2026)
+
+## Certifications
+
+- SAP Joule Agents (2026)
+- Microsoft Azure Fundamentals (2026)
+- IBM Data Analysis with Python (2024)
